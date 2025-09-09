@@ -1,0 +1,113 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Figtree', sans-serif;
+      background-color: hsl(47, 88%, 63%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: hsl(0, 0%, 100%);
+      border-radius: 20px;
+      border: 2px solid black; 
+      box-shadow: 10px 10px 0px #000;
+      max-width: 350px;
+      overflow: hidden;
+      transition: box-shadow 0.6s ease;
+    }
+
+    .card:hover {
+      box-shadow: 20px 20px 0px #000;
+      .card-content h3 {
+        color: hsl(47, 88%, 63%);
+      }
+    }
+
+    .card img.illustration {
+      border-radius: 30px;
+      padding: 1rem;
+      width: 100%;
+      display: block;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h2 {
+      background-color: hsl(47, 88%, 63%);
+      font-size: 0.9rem;
+      color: hsl(0, 0%, 7%);
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 13px; 
+      border-radius: 3px ;
+    }
+
+    .card-content .date {
+      font-size: 0.8rem;
+      color: hsl(0, 0%, 7%);
+      margin-bottom: 10px;
+    }
+
+    .card-content h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: hsl(0, 0%, 7%);
+    }
+
+    .card-content .content {
+      font-size: 0.9rem;
+      color:  hsl(0, 0%, 42%);
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .card-content .author {
+      color: hsl(230, 17%, 14%);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      width: 100%;
+    }
+    .profile {
+      width: 30px;
+      height: 30px;
+    }
+    .name{
+      font-weight: 800;
+      font-size: 12px;
+    }
+
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+      text-decoration: none;
+    }
+
+    .attribution a:hover {
+      text-decoration: underline;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        background-color: hsl(47, 88%, 63%)
+      }
+    }
